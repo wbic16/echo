@@ -33,6 +33,7 @@ fi
 echo "== phase 1: web root =="
 mkdir -p "$WEBROOT/.well-known/acme-challenge"
 cp "$STAGE/index.html" "$WEBROOT/index.html"
+chmod 644 "$WEBROOT/index.html"
 chown -R wbic16:wbic16 "$WEBROOT"
 echo "   $WEBROOT/index.html installed"
 
